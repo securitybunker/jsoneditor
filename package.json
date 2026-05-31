@@ -46,11 +46,11 @@
     "gulp": "^4.0.2",
     "gulp-clean-css": "^4.2.0",
     "gulp-concat-css": "^3.1.0",
-    "gulp-sass": "^4.0.2",
+    "gulp-sass": "^6.0.1",
     "jsdom": "^15.2.1",
     "json-loader": "^0.5.7",
     "mkdirp": "^0.5.1",
-    "mocha": "^6.2.2",
+    "mocha": "^11.7.6",
     "standard": "^14.3.1",
     "uglify-js": "^3.7.1",
     "webpack": "^4.41.2"
